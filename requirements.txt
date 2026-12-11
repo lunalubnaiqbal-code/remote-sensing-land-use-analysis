@@ -1,0 +1,17 @@
+
+flask
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+pillow
+
+flask
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+pillow
+reportlab
